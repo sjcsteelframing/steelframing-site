@@ -9,3 +9,6 @@ node_modules/
 
 # Rascunhos de conteúdo (não publicar)
 rascunhos/
+
+# arquivos temporários do sistema de arquivos (FUSE)
+.fuse_hidden*
