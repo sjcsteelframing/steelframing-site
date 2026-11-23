@@ -199,3 +199,12 @@
     }
   } catch (e) {}
 })();
+
+// ── Banners da NOTA Steel Framing ─────────────────────────────────────────────
+// A tabela de páginas e os textos ficam em /js/banners-nota.js. Para desligar, apague este bloco.
+(function () {
+  var s = document.createElement('script');
+  s.src = '/js/banners-nota.js';
+  s.defer = true;
+  document.head.appendChild(s);
+})();
