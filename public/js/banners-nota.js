@@ -4,6 +4,7 @@
  * PRODUTOS: textos de cada banner. Trocar uma frase = editar a linha aqui.
  * Para desligar todos os banners: tirar do global.js a linha que carrega este arquivo.
  *
+ * Páginas sem sumário (Mercado de Investimento, vs Alvenaria): só o horizontal, antes da navegação do fim da página.
  * Formatos: vertical na coluna do sumário (só no computador, fica fixo ao lado do texto) e
  * horizontal no fim do artigo (no celular vira cartão; no computador some quando a vertical existe).
  * Eventos no Analytics: banner_view e banner_click, com banner_name (nota_<produto>) e banner_position.
@@ -23,13 +24,45 @@
       foto: '/images/banners/nota-telhados.webp',
       fotoAlt: 'Tesouras de aço galvanizado de um telhado em Steel Framing, em obra',
       legenda: 'Foto de obra com participação do fundador.'
+    },
+    chales: {
+      linha: 'CHALÉS',
+      titulo: 'Chalés para usar, receber ou investir',
+      frase: 'A NOTA projeta, fornece e monta, de frente para a paisagem.',
+      dados: [['planta', '8 modelos, de 24 a 65 m²'], ['chave', '4 modelos entregues acabados']],
+      botao: 'Ver os chalés',
+      url: 'https://www.notasteelframing.com.br/chales/',
+      endereco: 'notasteelframing.com.br/chales',
+      foto: '/images/banners/nota-chales.webp',
+      fotoAlt: 'Três chalés em A numa encosta com vista para as montanhas',
+      selo: 'Imagem ilustrativa'
+    },
+    area_gourmet: {
+      linha: 'ÁREA GOURMET',
+      titulo: 'Área gourmet montada em até 10 dias',
+      frase: 'Depois da entrega das peças e com a área liberada. Estrutura fabricada fora, menos obra no quintal.',
+      dados: [['planta', '3 versões, de 28,8 a 43,2 m²'], ['contrato', 'Preço da construção fechado em contrato']],
+      botao: 'Ver as versões',
+      url: 'https://www.notasteelframing.com.br/area-gourmet/',
+      endereco: 'notasteelframing.com.br/area-gourmet',
+      foto: '/images/banners/nota-area-gourmet.webp',
+      fotoAlt: 'Área gourmet ao lado da piscina, com a família reunida à mesa',
+      selo: 'Imagem ilustrativa'
     }
   };
 
   var PAGINAS = {
     '/steel-framing/telhado/': 'telhados',
     '/steel-framing/aguenta-vento-forte/': 'telhados',
-    '/steel-framing-x-alvenaria/telhado/': 'telhados'
+    '/steel-framing-x-alvenaria/telhado/': 'telhados',
+    '/mercado-de-investimento/': 'chales',
+    '/mercado-de-investimento/airbnb-e-aluguel/': 'chales',
+    '/mercado-de-investimento/airbnb-e-aluguel/viabilidade-economica/': 'chales',
+    '/mercado-de-investimento/airbnb-e-aluguel/prazo-e-escala/': 'chales',
+    '/mercado-de-investimento/airbnb-e-aluguel/produto-e-conforto/': 'chales',
+    '/mercado-de-investimento/airbnb-e-aluguel/operacao-e-manutencao/': 'chales',
+    '/steel-framing-x-alvenaria/prazo/': 'area_gourmet',
+    '/steel-framing-x-alvenaria/mao-de-obra/': 'area_gourmet'
   };
 
   var REGIAO = 'Vale do Paraíba, Serra da Mantiqueira, Sul de Minas e Litoral Norte';
@@ -44,7 +77,10 @@
   var ICONES = {
     escudo: '<path d="M12 3l7 3v5c0 4.4-3 8.3-7 9.5C8 19.3 5 15.4 5 11V6l7-3z"/><path d="M9 12l2 2 4-4"/>',
     relogio: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
-    casa: '<path d="M4 11.5L12 5l8 6.5"/><path d="M6.5 10v9h11v-9"/><path d="M10.5 19v-5h3v5"/>'
+    casa: '<path d="M4 11.5L12 5l8 6.5"/><path d="M6.5 10v9h11v-9"/><path d="M10.5 19v-5h3v5"/>',
+    planta: '<rect x="4" y="4" width="16" height="16" rx="1"/><path d="M4 12h7v8"/><path d="M14 4v5h6"/>',
+    contrato: '<path d="M7 3.5h7l4 4V20.5H7z"/><path d="M14 3.5v4h4"/><path d="M9.5 13.5l2 2 3.5-3.5"/>',
+    chave: '<circle cx="8" cy="15" r="3.5"/><path d="M10.5 12.5L19 4"/><path d="M16 7l2.5 2.5"/><path d="M14 9l1.5 1.5"/>'
   };
 
   function icone(nome) {
@@ -75,7 +111,8 @@
   }
 
   function foto() {
-    return '<span class="nb-foto"><img src="' + p.foto + '" alt="' + p.fotoAlt + '" loading="lazy"></span>';
+    return '<span class="nb-foto"><img src="' + p.foto + '" alt="' + p.fotoAlt + '" loading="lazy">' +
+      (p.selo ? '<span class="nb-selo">' + p.selo + '</span>' : '') + '</span>';
   }
 
   function banner(formato, posicao) {
@@ -86,7 +123,7 @@
       ? '<span class="nb-corpo">' + topo() + '</span>' + foto() + '<span class="nb-pe">' + dados() + acao() + '</span>'
       : foto() + '<span class="nb-corpo">' + topo() + dados() + acao() + '</span>';
     el.innerHTML = '<a class="nb-link" href="' + link(posicao) + '" target="_blank" rel="noopener"><span class="nb-tag">ANÚNCIO</span>' + miolo + '</a>' +
-      '<p class="nb-legenda">' + AVISO + ' ' + p.legenda + '</p>';
+      '<p class="nb-legenda">' + AVISO + (p.legenda ? ' ' + p.legenda : '') + '</p>';
     el.querySelector('a').addEventListener('click', function () { evento('banner_click', posicao); });
     observar(el, posicao);
     return el;
@@ -143,6 +180,18 @@
       secRel.parentNode.insertBefore(sec, secRel);
     } else {
       secRel.parentNode.insertBefore(h, secRel);
+    }
+  } else {
+    // Páginas sem conclusão nem leituras relacionadas (Mercado de Investimento): antes da navegação do fim
+    var alvo = document.querySelector('section.next, #mais-conteudos, #fala-frame-ep16, .closing-parallax');
+    if (alvo) {
+      var solta = document.createElement('section');
+      solta.className = 'nb-secao nb-solta';
+      var caixa = document.createElement('div');
+      caixa.className = 'nb-caixa';
+      caixa.appendChild(h);
+      solta.appendChild(caixa);
+      alvo.parentNode.insertBefore(solta, alvo);
     }
   }
 })();

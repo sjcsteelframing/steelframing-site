@@ -248,6 +248,11 @@
 .nb-h .nb-foto:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#102A5C 0%,rgba(16,42,92,.82) 22%,rgba(16,42,92,.15) 62%,rgba(16,42,92,0) 100%)}
 .nb-h .nb-corpo{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;min-height:300px;max-width:64%;padding:26px 30px;box-sizing:border-box}
 .nb-secao{padding:8px 0 0}
+.nb-foto{position:relative}
+.nb-selo{position:absolute;right:10px;bottom:10px;z-index:1;background:rgba(11,15,16,.62);color:#fff;font-size:10.5px;font-weight:500;letter-spacing:.02em;padding:3px 8px;border-radius:4px}
+/* Páginas sem coluna de texto própria (Mercado de Investimento): faixa com a largura do texto */
+.nb-secao.nb-solta{padding:28px 0 60px;background:#fff}
+.nb-caixa{width:min(760px,calc(100% - 40px));margin:0 auto}
 
 /* Vertical (coluna do sumário): o sumário rola com a página e o banner fica fixo abaixo do cabeçalho */
 aside.toc.nb-com-banner{position:static;align-self:stretch}
