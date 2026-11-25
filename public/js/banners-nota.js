@@ -39,7 +39,7 @@
     },
     area_gourmet: {
       linha: 'ÁREA GOURMET',
-      titulo: 'Área gourmet montada em até 10 dias',
+      titulo: 'Área gourmet montada em até 10\u00a0dias',
       frase: 'Depois da entrega das peças e com a área liberada. Estrutura fabricada fora, menos obra no quintal.',
       dados: [['planta', '3 versões, de 28,8 a 43,2 m²'], ['contrato', 'Preço da construção fechado em contrato']],
       botao: 'Ver as versões',
