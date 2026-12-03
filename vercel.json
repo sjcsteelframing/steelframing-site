@@ -684,6 +684,38 @@
       "destination": "/content/mercado-de-investimento/financiamento-imovel-steel-framing/:path*"
     },
     {
+      "source": "/mercado-de-investimento/consorcio-para-construir",
+      "destination": "/content/mercado-de-investimento/consorcio-para-construir/index.html"
+    },
+    {
+      "source": "/mercado-de-investimento/consorcio-para-construir/",
+      "destination": "/content/mercado-de-investimento/consorcio-para-construir/index.html"
+    },
+    {
+      "source": "/mercado-de-investimento/consorcio-para-construir/casa-propria",
+      "destination": "/content/mercado-de-investimento/consorcio-para-construir/casa-propria/index.html"
+    },
+    {
+      "source": "/mercado-de-investimento/consorcio-para-construir/casa-propria/",
+      "destination": "/content/mercado-de-investimento/consorcio-para-construir/casa-propria/index.html"
+    },
+    {
+      "source": "/mercado-de-investimento/consorcio-para-construir/chale-casa-de-campo",
+      "destination": "/content/mercado-de-investimento/consorcio-para-construir/chale-casa-de-campo/index.html"
+    },
+    {
+      "source": "/mercado-de-investimento/consorcio-para-construir/chale-casa-de-campo/",
+      "destination": "/content/mercado-de-investimento/consorcio-para-construir/chale-casa-de-campo/index.html"
+    },
+    {
+      "source": "/mercado-de-investimento/consorcio-para-construir/reformar-ou-ampliar",
+      "destination": "/content/mercado-de-investimento/consorcio-para-construir/reformar-ou-ampliar/index.html"
+    },
+    {
+      "source": "/mercado-de-investimento/consorcio-para-construir/reformar-ou-ampliar/",
+      "destination": "/content/mercado-de-investimento/consorcio-para-construir/reformar-ou-ampliar/index.html"
+    },
+    {
       "source": "/eventos/construlev-expo-2026",
       "destination": "/content/eventos/construlev-expo-2026/index.html"
     },
