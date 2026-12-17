@@ -1,5 +1,5 @@
 # Mapa de Imagens — Página "Steel Frame aguenta vento forte?"
-**URL da página:** `https://steelframing.com.br/steel-framing/aguenta-vento-forte/`
+**URL da página:** `https://www.steelframing.com.br/steel-framing/aguenta-vento-forte/`
 **Pasta local:** `C:\Claude\SteelFraming\Site\public\images\steel-framing\aguenta-vento-forte\`
 
 ---

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://steelframing.com.br/sitemap.xml
+Sitemap: https://www.steelframing.com.br/sitemap.xml

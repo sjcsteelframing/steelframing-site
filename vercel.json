@@ -12,13 +12,23 @@
       "permanent": true
     },
     {
+      "source": "/notasc",
+      "destination": "https://www.notasteelframing.com.br/",
+      "permanent": true
+    },
+    {
+      "source": "/notasc/(.*)",
+      "destination": "https://www.notasteelframing.com.br/$1",
+      "permanent": true
+    },
+    {
       "source": "/duvidas",
       "destination": "/duvidas/",
       "permanent": true
     },
     {
-      "source": "/fala-frame/",
-      "destination": "/fala-frame",
+      "source": "/fala-frame",
+      "destination": "/fala-frame/",
       "permanent": true
     },
     {
@@ -286,70 +296,6 @@
     {
       "source": "/busca/",
       "destination": "/busca/index.html"
-    },
-    {
-      "source": "/notasc",
-      "destination": "/notasc/index.html"
-    },
-    {
-      "source": "/notasc/",
-      "destination": "/notasc/index.html"
-    },
-    {
-      "source": "/notasc/chales",
-      "destination": "/notasc/chales/index.html"
-    },
-    {
-      "source": "/notasc/chales/",
-      "destination": "/notasc/chales/index.html"
-    },
-    {
-      "source": "/notasc/chales/beija-flor",
-      "destination": "/notasc/chales/beija-flor/index.html"
-    },
-    {
-      "source": "/notasc/chales/beija-flor/",
-      "destination": "/notasc/chales/beija-flor/index.html"
-    },
-    {
-      "source": "/notasc/servicos/administracao-de-obra",
-      "destination": "/notasc/servicos/administracao-de-obra/index.html"
-    },
-    {
-      "source": "/notasc/servicos/administracao-de-obra/",
-      "destination": "/notasc/servicos/administracao-de-obra/index.html"
-    },
-    {
-      "source": "/notasc/investimento",
-      "destination": "/notasc/investimento/index.html"
-    },
-    {
-      "source": "/notasc/investimento/",
-      "destination": "/notasc/investimento/index.html"
-    },
-    {
-      "source": "/notasc/como-funciona",
-      "destination": "/notasc/como-funciona/index.html"
-    },
-    {
-      "source": "/notasc/como-funciona/",
-      "destination": "/notasc/como-funciona/index.html"
-    },
-    {
-      "source": "/notasc/sobre",
-      "destination": "/notasc/sobre/index.html"
-    },
-    {
-      "source": "/notasc/sobre/",
-      "destination": "/notasc/sobre/index.html"
-    },
-    {
-      "source": "/notasc/contato",
-      "destination": "/notasc/contato/index.html"
-    },
-    {
-      "source": "/notasc/contato/",
-      "destination": "/notasc/contato/index.html"
     },
     {
       "source": "/contato",
@@ -834,6 +780,17 @@
     {
       "source": "/en/mercado-de-investimento/airbnb-e-aluguel/economic-feasibility/",
       "destination": "/content/en/mercado-de-investimento/airbnb-e-aluguel/economic-feasibility/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/content/mercado-de-investimento/financiamento-imovel-steel-framing/integracao/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ]
 }
