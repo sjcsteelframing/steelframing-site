@@ -15,11 +15,11 @@
     : '/images/home/';
 
   const HOME_IMAGES = {
-    hero:       imageBase + 'SF_hero_principal-ingles.png',
-    'o-que-e-lsf': '/images/oque-e-lightsteelframing/lsf-significado-do-nome-ingles.png',
-    comparacao: '/images/steelframing-vs-alvenaria/steel-framing-vs-alvenaria-criterios-de-decisao-en.png',
-    airbnb:     '/images/mercado-de-investimento/airbnb/i23.png',
-    investimento: imageBase + 'SF_home_mercado-investimento-ingles.jpg'
+    hero:       imageBase + 'SF_hero_principal-ingles.webp',
+    'o-que-e-lsf': '/images/oque-e-lightsteelframing/lsf-significado-do-nome-ingles.webp',
+    comparacao: '/images/steelframing-vs-alvenaria/steel-framing-vs-alvenaria-criterios-de-decisao-en.webp',
+    airbnb:     '/images/mercado-de-investimento/airbnb/i23.webp',
+    investimento: imageBase + 'SF_home_mercado-investimento-ingles.webp'
   };
 
   document.querySelectorAll('[data-home-image]').forEach((element) => {
